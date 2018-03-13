@@ -9,9 +9,20 @@ In our computations, we exploit BrainWeb anatomical atlas. To use it:
 1. Go to [BrainWeb](http://brainweb.bic.mni.mcgill.ca/brainweb/anatomic_normal_20.html)'s anatomical models of 20 normal brains. 
 2. Select subject number (we picked no. 4).
 3. Click "Download" next to Vessels category. You will be moved to next page.
-4. Here, you should see features of your data like [here](cancer/pictures_wiki/minc_data.png). They are not relevant now, however they are important for formating your pictures in the future. BrainWeb data consists of voxels (small boxes) and each of these voxels is assigned to one category (for example, Vessels, Skull, ...). 
-5. Then, choose raw byte (unsigned) as file format and your favourite compression type.
+4. Here, you should see features of your data like [here](https://github.com/qbini94/cancer/blob/master/pictures_wiki/minc_data.png?raw=true). They are not relevant now, however they are important for formating your pictures in the future. BrainWeb data consists of voxels (small boxes) and each of these voxels is assigned to one category (for example, Vessels, Skull, ...). The most important features are **length** and **step**: **step** tells you the length of the voxel edge in particular direction [mm] and **length** describes how many steps are in particular direction. So, corresponding picture to our example has dimension 18.1 cm x 21.7 cm x 18.1 cm.
+5. Now, choose raw byte (unsigned) as file format and your favourite compression type.
 6. Click "Start download!".
+7. **(conversion to category type ... )**
+
+## How to visualize data and (if necessary) choose smaller segment?
+
+## How to prepare data for FEniCS computation?
+
+## How to fit parameters (fit no. 1)?
+
+## How to fit parameters (fit no. 2)?
+
+## How to run simulations with fitted parameters?
 
 
 
