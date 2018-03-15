@@ -36,4 +36,4 @@ The procedure is similar to the previous one. Open our exemplary file **cell3D_f
 4. During PSO iterations, file results.txt will be generated to save result of each individual iteration (quadratic cost as well as volumes of tumour in each time point). This is helpful to see what happens if PSO iterations do not converge.
 
 ## How to run simulations with fitted parameters?
-(...)
+Use file **simulate.py**. It's built in the same manner as **food3D_fit.py** and **cell3D_fit.py**. Fill in all values of parameters obtained in the previous step and run the file. The code should generate 3D plots for each time point which may be watched in ParaView. Enjoy!
