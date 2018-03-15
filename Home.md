@@ -22,6 +22,7 @@ It's time to use converted file in FEniCS. We define blood vessels as CellFuncti
 1. Open **vessel_function.py**.
 2. Determine size of your mesh (default: 20 x 20 x 20) - lines 15-17.
 3. Fill in name of your converted file (line 63) and run the code.
+
 From now on, you have to put the resulting file in all directories you want to use for further computations.
 
 ## How to fit parameters (fit no. 1)?
