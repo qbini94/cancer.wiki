@@ -18,7 +18,11 @@ In our computations, we exploit BrainWeb anatomical atlas. To use it:
 (...)
 
 ## How to prepare data for FEniCS computation?
-(...)
+It's time to use converted file in FEniCS. We define blood vessels as CellFunction, i.e. it is 1 if blood vessel is in that cell or 0 otherwise. To prepare this definition in FEniCS-specific way:
+1. Open **vessel_function.py**.
+2. Determine size of your mesh (default: 20 x 20 x 20) - lines 15-17.
+3. Fill in name of your converted file (line 63) and run the code.
+From now on, you have to put the resulting file in all directories you want to use for further computations.
 
 ## How to fit parameters (fit no. 1)?
 We provide example (**food3D_fit.py**) which allows to fit parameters in fit no. 1 for three type of blood vessels. In general:
