@@ -19,14 +19,15 @@ In our computations, we exploit BrainWeb anatomical atlas. To use it:
 ## How to prepare data for FEniCS computation?
 
 ## How to fit parameters (fit no. 1)?
-We provide example (food_fit.py) which allows to fit parameters in fit no. 1 for three type of blood vessels. In general:
+We provide example (**food3D_fit.py**) which allows to fit parameters in fit no. 1 for three type of blood vessels. In general:
 1. You need files from last step (f_r.txt, f_b.txt, f_g.txt), put them in the directory you use for computation.
 2. Decide what is the mesh size you want to use for PDE discretization (default: nx = 20, ny = 20, nz = 20).
 3. Decide which points should be used for optimization (examples are in lines 120 - 134).
 4. You can also decide about time of simulation in days (default T = 90 days), number of steps in time (default num_steps = 180), constraints on parameters (see line 143).
-5. During PSO iterations, file results.txt will be generated to save result of each individual iteration.
+5. During PSO iterations, file results.txt will be generated to save result of each individual iteration. This is helpful to see what happens if PSO iterations do not converge.
 
 ## How to fit parameters (fit no. 2)?
+The procedure is similar to the previous one. 
 
 ## How to run simulations with fitted parameters?
 
